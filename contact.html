@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Green Code IT Services</title>
+    <link rel="shortcut icon" href="./Assets/favicon.ico" type="image/x-icon">
+    <meta name="description" content="Get in touch with Green Code for your IT service needs. Call us, send a message, or visit our office for web development, mobile apps, and training.">
+    <meta name="keywords" content="contact Green Code, IT services contact, web development quote, mobile app consultation">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- <a href="#main-content" class="skip-link">Skip to main content</a> -->
+    
+    <header class="header" role="banner">
+        <nav class="nav-container" role="navigation" style="margin: 0 20px;" aria-label="Main navigation">
+            <div class="nav-brand">
+                <img src="./Assets/gc_logo_jpg.jpg" alt="Green Code Logo" class="logo">
+                <!-- <img src="https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg?auto=compress&cs=tinysrgb&w=100&h=40&fit=crop" alt="Green Code Logo" class="logo"> -->
+                <!-- <span class="brand-name">GREEN&nbsp;<span style="color:  #666666;">CODE&nbsp;</span> <br>
+                    <span style="color:  #666666;">IT&nbsp;</span>SOLUTIONS</span> -->
+            </div>
+            
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+            
+            <ul class="nav-menu" role="menubar">
+                <li role="none"><a href="/" role="menuitem">Home</a></li>
+                <li role="none"><a href="/services.html" role="menuitem">Services</a></li>
+                <li role="none"><a href="/internship.html" role="menuitem">Internship</a></li>
+                <li role="none"><a href="/about.html" role="menuitem">About</a></li>
+                <li role="none"><a href="/contact.html" role="menuitem" aria-current="page">Contact</a></li>
+            </ul>
+            
+            <!-- <a href="tel:+15550123" class="nav-phone" aria-label="Call us at +1 555 0123">
+                📞 +1 (555) 0123
+            </a> -->
+        </nav>
+    </header>
+
+    <!-- <nav class="breadcrumb" aria-label="Breadcrumb">
+        <div class="container">
+            <ol class="breadcrumb-list">
+                <li><a href="/">Home</a></li>
+                <li aria-current="page">Contact</li>
+            </ol>
+        </div>
+    </nav> -->
+
+    <main id="main-content" role="main">
+        <!-- Contact Hero Section -->
+        <section class="contact-hero" aria-labelledby="contact-hero-title">
+            <div class="container">
+                <h1 id="contact-hero-title" class="hero-title">
+                    Let's <span class="text-accent">Connect</span> and Build Something Amazing
+                </h1>
+                <p class="hero-description">
+                    Ready to start your project? We're here to help bring your ideas to life. 
+                    Get in touch with our team for a free consultation.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Methods -->
+        <section class="contact-methods" aria-labelledby="contact-methods-title">
+            <div class="container">
+                <h2 id="contact-methods-title" class="section-title">Get In Touch</h2>
+                <div class="contact-grid">
+                    <div class="contact-method">
+                        <div class="contact-icon">📞</div>
+                        <h3>Call Us</h3>
+                        <p>Speak directly with our team for immediate assistance and consultation.</p>
+                        <a href="tel:+15550123" class="contact-link">+1 (555) 0123</a>
+                        <p class="contact-hours">Mon-Fri: 9AM-6PM EST</p>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <div class="contact-icon">💬</div>
+                        <h3>WhatsApp</h3>
+                        <p>Quick messages and instant communication for urgent inquiries.</p>
+                        <a href="https://wa.me/15550123" target="_blank" rel="noopener" class="contact-link">Message on WhatsApp</a>
+                        <p class="contact-hours">Available 24/7</p>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <div class="contact-icon">✉️</div>
+                        <h3>Email</h3>
+                        <p>Send us detailed project requirements and we'll respond within 24 hours.</p>
+                        <a href="mailto:info@greencode.com" class="contact-link">info@greencode.com</a>
+                        <p class="contact-hours">Response within 24 hours</p>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <div class="contact-icon">📍</div>
+                        <h3>Visit Us</h3>
+                        <p>Schedule an in-person meeting at our office for detailed project discussions.</p>
+                        <address class="contact-address">
+                            123 Tech Street<br>
+                            Innovation District<br>
+                            Tech City, TC 12345
+                        </address>
+                        <p class="contact-hours">By appointment only</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section class="contact-form-section" aria-labelledby="form-title">
+            <div class="container">
+                <div class="form-container">
+                    <div class="form-intro">
+                        <h2 id="form-title">Send Us a Message</h2>
+                        <p>Fill out the form below and we'll get back to you within 24 hours with a detailed response to your inquiry.</p>
+                    </div>
+                    
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName" class="form-label">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" class="form-input" required 
+                                       aria-describedby="firstName-error">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="lastName" class="form-label">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" class="form-input" required 
+                                       aria-describedby="lastName-error">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address *</label>
+                                <input type="email" id="email" name="email" class="form-input" required 
+                                       aria-describedby="email-error">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" class="form-input" required 
+                                       placeholder="(555) 123-4567" aria-describedby="phone-error">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company" class="form-label">Company/Organization</label>
+                            <input type="text" id="company" name="company" class="form-input">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service" class="form-label">Service Interest *</label>
+                            <select id="service" name="service" class="form-select" required 
+                                    aria-describedby="service-error">
+                                <option value="">Select a service...</option>
+                                <option value="web-development">Web Development</option>
+                                <option value="mobile-development">Mobile App Development</option>
+                                <option value="training">IT Training Courses</option>
+                                <option value="internship">Internship Program</option>
+                                <option value="consultation">General Consultation</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <!-- <div class="form-group">
+                            <label for="budget" class="form-label">Project Budget Range</label>
+                            <select id="budget" name="budget" class="form-select">
+                                <option value="">Select budget range...</option>
+                                <option value="under-5k">Under $5,000</option>
+                                <option value="5k-10k">$5,000 - $10,000</option>
+                                <option value="10k-25k">$10,000 - $25,000</option>
+                                <option value="25k-50k">$25,000 - $50,000</option>
+                                <option value="over-50k">Over $50,000</option>
+                                <option value="discuss">Prefer to discuss</option>
+                            </select>
+                        </div> -->
+                        
+                        <!-- <div class="form-group">
+                            <label for="timeline" class="form-label">Project Timeline</label>
+                            <select id="timeline" name="timeline" class="form-select">
+                                <option value="">Select timeline...</option>
+                                <option value="asap">ASAP</option>
+                                <option value="1-month">Within 1 month</option>
+                                <option value="2-3-months">2-3 months</option>
+                                <option value="3-6-months">3-6 months</option>
+                                <option value="6-months-plus">6+ months</option>
+                                <option value="flexible">Flexible</option>
+                            </select>
+                        </div> -->
+                        
+                        <div class="form-group">
+                            <label for="message" class="form-label">Project Details *</label>
+                            <textarea id="message" name="message" class="form-textarea" required 
+                                      placeholder="Please describe your project requirements, goals, and any specific features you need..."
+                                      minlength="50" aria-describedby="message-error"></textarea>
+                            <div class="form-hint">Minimum 50 characters required</div>
+                        </div>
+                        
+                        <!-- <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="newsletter" name="newsletter" class="form-checkbox">
+                                <span class="checkbox-text">Subscribe to our newsletter for IT tips and updates</span>
+                            </label>
+                        </div> -->
+                        
+                        <!-- <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="privacy" name="privacy" class="form-checkbox" required>
+                                <span class="checkbox-text">I agree to the <a href="/privacy.html" target="_blank">Privacy Policy</a> and Terms of Service *</span>
+                            </label>
+                        </div>
+                         -->
+                        <button type="submit" class="btn btn-primary btn-small">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section" aria-labelledby="faq-title">
+            <div class="container">
+                <h2 id="faq-title" class="section-title">Frequently Asked Questions</h2>
+                
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h3>How quickly can you start my project?</h3>
+                        <p>We typically begin new projects within 1-2 weeks of contract signing, depending on our current workload and project complexity.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>Do you provide ongoing support?</h3>
+                        <p>Yes, we offer various support packages including maintenance, updates, and technical support to ensure your project continues to perform optimally.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>What information do you need to provide a quote?</h3>
+                        <p>We need details about your project goals, required features, target audience, timeline, and budget range to provide an accurate estimate.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>Do you work with clients remotely?</h3>
+                        <p>Absolutely! We work with clients worldwide and have established processes for remote collaboration and project management.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>What payment methods do you accept?</h3>
+                        <p>We accept bank transfers, credit cards, and PayPal. Payment terms are typically structured in milestones throughout the project.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>Can you help with existing projects?</h3>
+                        <p>Yes, we can take over existing projects, provide maintenance for current systems, or add new features to your existing applications.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section (Placeholder) -->
+        <section class="map-section" aria-labelledby="map-title">
+            <div class="container">
+                <h2 id="map-title" class="section-title">Our Location</h2>
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <div class="map-content">
+                            <h3>GreenCodeX Office</h3>
+                            <address>
+                                123 Tech Street<br>
+                                Innovation District<br>
+                                Tech City, TC 12345
+                            </address>
+                            <p><strong>Office Hours:</strong><br>
+                            Monday - Friday: 9:00 AM - 6:00 PM<br>
+                            Saturday: 10:00 AM - 2:00 PM<br>
+                            Sunday: Closed</p>
+                            <a href="tel:+15550123" class="btn btn-primary">📞 Call Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>GreenCodeX</h3>
+                    <p>Empowering your digital future with expert IT solutions and comprehensive training programs.</p>
+                    <div class="footer-contact">
+                        <a href="tel:+15550123" class="footer-phone">📞 +1 (555) 0123</a>
+                        <a href="mailto:info@greencode.com" class="footer-email">✉️ info@greencode.com</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="/web-development.html">Web Development</a></li>
+                        <li><a href="mobile-development.html">Mobile Development</a></li>
+                        <li><a href="/training.html">IT Training</a></li>
+                        <li><a href="/internship.html">Internship Program</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="/about.html">About Us</a></li>
+                        <li><a href="/portfolio.html">Portfolio</a></li>
+                        <li><a href="/contact.html">Contact</a></li>
+                        <!-- <li><a href="/privacy.html">Privacy Policy</a></li> -->
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                        <a href="#" aria-label="Twitter">Twitter</a>
+                        <a href="#" aria-label="GitHub">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 GreenCodeX. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="floating-contact">
+        <a href="tel:+15550123" class="floating-btn" aria-label="Call us now">📞</a>
+    </div>
+
+    <div class="whatsapp-float">
+        <a href="https://wa.me/15550123" target="_blank" rel="noopener" class="whatsapp-btn" aria-label="Contact us on WhatsApp">💬</a>
+    </div>
+
+    <script src="script.js"></script>
+
+    <style>
+        /* Contact Page Specific Styles */
+        .contact-hero {
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-green-dark) 100%);
+            color: var(--white);
+            padding: var(--space-8) 0;
+            text-align: center;
+        }
+
+        .contact-hero .hero-title {
+            color: var(--white);
+            margin-bottom: var(--space-3);
+        }
+
+        .contact-hero .hero-description {
+            color: rgba(255, 255, 255, 0.9);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact-methods {
+            padding: var(--space-10) 0;
+        }
+
+        .contact-grid {
+            display: grid;
+            gap: var(--space-6);
+            margin-top: var(--space-8);
+        }
+
+        @media (min-width: 768px) {
+            .contact-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .contact-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        .contact-method {
+            text-align: center;
+            padding: var(--space-6);
+            background-color: var(--white);
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--box-shadow);
+            transition: transform var(--transition-normal);
+        }
+
+        .contact-method:hover {
+            transform: translateY(-4px);
+        }
+
+        .contact-icon {
+            font-size: var(--text-4xl);
+            margin-bottom: var(--space-3);
+        }
+
+        .contact-method h3 {
+            color: var(--light-black);
+            margin-bottom: var(--space-2);
+        }
+
+        .contact-link {
+            display: inline-block;
+            color: var(--primary-green);
+            font-weight: 600;
+            font-size: var(--text-lg);
+            margin: var(--space-2) 0;
+            text-decoration: none;
+        }
+
+        .contact-link:hover {
+            color: var(--primary-green-dark);
+        }
+
+        .contact-hours {
+            font-size: var(--text-sm);
+            color: var(--medium-gray);
+            margin: 0;
+        }
+
+        .contact-address {
+            font-style: normal;
+            color: var(--medium-gray);
+            line-height: 1.6;
+        }
+
+        .contact-form-section {
+            background-color: var(--light-gray);
+            padding: var(--space-10) 0;
+        }
+
+        .form-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--white);
+            padding: var(--space-8);
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--box-shadow-lg);
+        }
+
+        .form-intro {
+            text-align: center;
+            margin-bottom: var(--space-8);
+        }
+
+        .form-intro h2 {
+            color: var(--light-black);
+            margin-bottom: var(--space-3);
+        }
+
+        .form-row {
+            display: grid;
+            gap: var(--space-4);
+        }
+
+        @media (min-width: 768px) {
+            .form-row {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .form-hint {
+            font-size: var(--text-sm);
+            color: var(--medium-gray);
+            margin-top: var(--space-1);
+        }
+
+        .checkbox-label {
+            display: flex;
+            align-items: flex-start;
+            gap: var(--space-2);
+            cursor: pointer;
+            font-size: var(--text-sm);
+        }
+
+        .form-checkbox {
+            margin: 0;
+            flex-shrink: 0;
+        }
+
+        .checkbox-text {
+            color: var(--medium-gray);
+            line-height: 1.5;
+        }
+
+        .checkbox-text a {
+            color: var(--primary-green);
+        }
+
+        .faq-section {
+            padding: var(--space-10) 0;
+        }
+
+        .faq-grid {
+            display: grid;
+            gap: var(--space-6);
+            margin-top: var(--space-8);
+        }
+
+        @media (min-width: 768px) {
+            .faq-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .faq-item {
+            background-color: var(--white);
+            padding: var(--space-6);
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--box-shadow);
+        }
+
+        .faq-item h3 {
+            color: var(--light-black);
+            margin-bottom: var(--space-2);
+            font-size: var(--text-lg);
+        }
+
+        .faq-item p {
+            color: var(--medium-gray);
+            margin: 0;
+        }
+
+        .map-section {
+            background-color: var(--light-gray);
+            padding: var(--space-10) 0;
+        }
+
+        .map-container {
+            margin-top: var(--space-8);
+        }
+
+        .map-placeholder {
+            background-color: var(--white);
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            box-shadow: var(--box-shadow);
+            min-height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .map-content {
+            text-align: center;
+            padding: var(--space-6);
+        }
+
+        .map-content h3 {
+            color: var(--light-black);
+            margin-bottom: var(--space-3);
+        }
+
+        .map-content address {
+            font-style: normal;
+            color: var(--medium-gray);
+            margin-bottom: var(--space-4);
+            line-height: 1.6;
+        }
+
+        .map-content p {
+            color: var(--medium-gray);
+            margin-bottom: var(--space-4);
+        }
+
+        /* Form validation styles */
+        .form-input.error,
+        .form-textarea.error,
+        .form-select.error {
+            border-color: var(--error-red);
+        }
+
+        .form-success-message {
+            background-color: #d4edda;
+            color: #155724;
+            padding: var(--space-4);
+            border-radius: var(--border-radius);
+            margin-bottom: var(--space-4);
+            border: 1px solid #c3e6cb;
+        }
+
+        .form-error-message {
+            background-color: #f8d7da;
+            color: #721c24;
+            padding: var(--space-4);
+            border-radius: var(--border-radius);
+            margin-bottom: var(--space-4);
+            border: 1px solid #f5c6cb;
+        }
+    </style>
+</body>
+</html>
